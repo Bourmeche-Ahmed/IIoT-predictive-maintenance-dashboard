@@ -1,0 +1,29 @@
+{
+  "factory_name": "steg",
+  "machines": [
+    {
+      "id": "m1",
+      "name": "Motor A",
+      "type": "Motor",
+      "temp": 75,
+      "vib": 0.35,
+      "pres": 5
+    },
+    {
+      "id": "m2",
+      "name": "Pump B",
+      "type": "Pump",
+      "temp": 65,
+      "vib": 0.28,
+      "pres": 6
+    },
+    {
+      "id": "m3",
+      "name": "Compressor C",
+      "type": "Compressor",
+      "temp": 85,
+      "vib": 0.45,
+      "pres": 8
+    }
+  ]
+}
