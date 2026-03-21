@@ -14,8 +14,8 @@ Real-time industrial machine health monitoring with AI-powered anomaly detection
 
 ## Screenshots
 
-<img src="assets/onboarding.png" width="49%"/> <img src="assets/overview.png" width="49%"/>
-<img src="assets/detail.png" width="49%"/> <img src="assets/report.png" width="49%"/>
+<img src="assets/onboarding.png"/> 
+<img src="assets/overview.png" width="32%"/> <img src="assets/detail.png" width="32%"/> <img src="assets/report.png" width="32%"/>
 ## What it does
 
 Configure your factory (machines, types, sensor baselines) through an onboarding interface. The system deploys a dedicated **Isolation Forest ML model** per machine, trains on normal operation, then monitors every machine in real time at 1-second resolution.
