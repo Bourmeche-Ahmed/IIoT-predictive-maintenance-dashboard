@@ -8,7 +8,12 @@ Real-time industrial machine health monitoring with AI-powered anomaly detection
 ![Flask](https://img.shields.io/badge/REST%20API-Flask-000000?style=flat-square&logo=flask)
 
 ---
+## Screenshots
 
+![Onboarding](assets/onboarding.png)
+![Overview](assets/overview.png)
+![Machine detail](assets/detail.png)
+![PDF Report](assets/report.png)
 ## What it does
 
 Configure your factory (machines, types, sensor baselines) through an onboarding interface. The system deploys a dedicated **Isolation Forest ML model** per machine, trains on normal operation, then monitors every machine in real time at 1-second resolution.
