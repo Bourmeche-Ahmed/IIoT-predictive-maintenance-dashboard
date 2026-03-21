@@ -9,13 +9,6 @@ Real-time industrial machine health monitoring with AI-powered anomaly detection
 
 ---
 ## Screenshots
-
-## Screenshots
-
-## Screenshots
-
-## Screenshots
-
 <img src="assets/onboarding.png" width="49%"/> <img src="assets/overview.png" width="49%"/>
 <img src="assets/detail.png" width="49%"/> <img src="assets/report.png" width="49%"/>
 ## What it does
