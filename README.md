@@ -1,70 +1,50 @@
-# Getting Started with Create React App
+# IIoT Predictive Maintenance Platform
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Real-time industrial machine health monitoring with AI-powered anomaly detection — built as an Industry 4.0 edge analytics system.
 
-## Available Scripts
+![Python](https://img.shields.io/badge/Python-3.12-blue?style=flat-square&logo=python)
+![React](https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react)
+![scikit-learn](https://img.shields.io/badge/Isolation%20Forest-scikit--learn-F7931E?style=flat-square)
+![Flask](https://img.shields.io/badge/REST%20API-Flask-000000?style=flat-square&logo=flask)
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## What it does
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Configure your factory (machines, types, sensor baselines) through an onboarding interface. The system deploys a dedicated **Isolation Forest ML model** per machine, trains on normal operation, then monitors every machine in real time at 1-second resolution.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+When a fault develops it detects the anomaly, classifies the fault type, estimates time to failure, generates a maintenance recommendation, and simulates sending a critical alert to the engineer. A one-click PDF report is available at any time.
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Tech stack
 
-### `npm run build`
+| Layer | Technology |
+|---|---|
+| ML | scikit-learn — Isolation Forest (unsupervised) |
+| Backend | Python 3.12, Flask, threading |
+| Frontend | React 18, Recharts, Axios |
+| PDF | ReportLab |
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Run locally
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```bash
+pip install numpy scikit-learn flask flask-cors reportlab
+npm install
+python app.py        # Terminal 1
+npm start            # Terminal 2
+```
 
-### `npm run eject`
+Open `http://localhost:3000`, configure your factory, click **Deploy**.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Industrial context
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Implements real IIoT concepts: edge computing, OT/IT convergence, ISA-18.2 alarm severity levels, and predictive vs reactive maintenance — directly relevant to Industrial IT & Automation engineering.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+---
 
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+**Ahmed Bourmeche** — Industrial IT & Automation, INSAT Tunisia
